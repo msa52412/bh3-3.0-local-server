@@ -1,0 +1,15 @@
+# 签名密钥 / 私钥不入库
+build/apk/sign/
+*.keystore
+*.jks
+*.p12
+*.key
+build/server/key29b.pem
+
+# 第三方下载清单（含网盘链接，不入库）
+资源依赖.txt
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+desktop.ini

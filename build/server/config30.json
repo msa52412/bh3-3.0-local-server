@@ -1,0 +1,50 @@
+{
+ "_note": "2.9 本地服务端应答配置。结构借自 2.4/server/dispatch_override.json（gateway 段）+ 客户端 JSON 解析字段（region_list/dispatch_url，来自 stringliteral 0x58E16EC/0x58E16F0）。2.9 实机尚未逐字段验证。{host} 由 mock29 替换成 region29.json 的 local_host。",
+ "dispatch": {
+  "retcode": 0,
+  "region_list": [
+   {
+    "name": "os",
+    "title": "Asia",
+    "dispatch_url": "http://127.0.0.1:{http_port}/query_gateway"
+   }
+  ]
+ },
+ "gateway": {
+  "retcode": 0,
+  "gateway": {
+   "ip": "{host}",
+   "port": 21019
+  },
+  "gameserver": {
+   "ip": "{host}",
+   "port": "{game_port}"
+  },
+  "is_data_ready": true,
+  "account_url": "http://{host}:{http_port}/account",
+  "account_url_backup": "http://{host}:{http_port}/account",
+  "asset_boundle_url": "http://{host}:{http_port}/asset_bundle",
+  "server_cur_time": 0,
+  "server_cur_timezone": 8,
+  "ext": {
+   "is_xxxx": 0,
+   "forbid_new_user": false,
+   "forbid_recharge": true,
+   "recharge_max_limit": 0,
+   "data_use_asset_boundle": "1",
+   "res_use_asset_boundle": "1",
+   "show_version_text": true,
+   "oaserver_url": "http://{host}:{http_port}/account",
+   "ex_res_server_url": "{host}:{http_port}/assets",
+   "ex_res_filename": "",
+   "ex_res_video_path": "",
+   "ex_res_buff_size": 0,
+   "ex_res_version_code": "",
+   "forbid_risk_data": 1,
+   "forbid_report_net_err": 1,
+   "update_streaming_asb": 0,
+   "streaming_asb_check_crc": 0,
+   "ex_res_use_http": "1"
+  }
+ }
+}

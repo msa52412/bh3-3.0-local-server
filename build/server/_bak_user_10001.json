@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "fixture": "bh30-minimal-from-scratch",
+  "uid": 10001,
+  "account_mode": "local-minimal",
+  "is_first_login": true,
+  "main": {
+    "nickname": "Captain",
+    "level": 80,
+    "exp": 0,
+    "hcoin": 1000000,
+    "scoin": 1000000,
+    "mcoin": 666666,
+    "stamina": 160,
+    "stamina_recover_left_time": 7200,
+    "stamina_recover_config_time": 7200,
+    "skill_point": 20,
+    "skill_point_limit": 20,
+    "assistant_avatar_id": 101,
+    "is_all": true
+  },
+  "avatar_list": [
+    {
+      "avatar_id": 101,
+      "star": 1,
+      "level": 1,
+      "exp": 0
+    }
+  ],
+  "notes": "3.0 最小账号：不带 2.9 的技能/武器/圣痕 id（3.0 表里查不到会 NRE / KeyNotFound）",
+  "weapon_list": [],
+  "stigmata_list": []
+}

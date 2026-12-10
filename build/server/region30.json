@@ -1,0 +1,29 @@
+{
+  "_note": "区服档案 · 单一真源。packages/dispatch/asset_bundle 段都从这里取，别再散落在脚本里。",
+  "active": "asia",
+  "profiles": {
+    "asia": {
+      "label": "亚服（企业版 NGHSoD）",
+      "package": "com.miHoYo.enterprise.NGHSoD",
+      "version_name": "2.9.0",
+      "version_code": 190,
+      "dispatch_host": "global01.os.honkaiimpact3.com",
+      "asset_bundle_seg": "overseas01",
+      "region_name": "server29-asia",
+      "language": "en",
+      "local_host": "127.0.0.1",
+      "evidence": "APK honkai-impact-3rd-asia-2-9-0.apk：android:package=com.miHoYo.enterprise.NGHSoD, versionCode=190; dispatch 域名取自 7.0 channelconfig_patch.json 的 asia 条目，2.9 未实机验证"
+    },
+    "jp": {
+      "label": "日服（bh3rdJP）",
+      "package": "com.miHoYo.bh3rdJP",
+      "version_name": "2.9.0",
+      "version_code": 190,
+      "dispatch_host": "global1.houkai3rd.com",
+      "asset_bundle_seg": "overseas01",
+      "region_name": "server29-local",
+      "language": "ja",
+      "evidence": "docs/B7 实测：包名 com.miHoYo.bh3rdJP, versionCode=190; mock29 原硬编码域名"
+    }
+  }
+}

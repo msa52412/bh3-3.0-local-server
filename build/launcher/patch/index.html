@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>崩坏3 · 本地启动器</title>
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; height: 100%;
+    background: #0b0d14;
+    background-image: radial-gradient(1200px 600px at 50% -10%, #1b2440 0%, #0b0d14 60%);
+    color: #e8ecf6;
+    font-family: -apple-system, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+    overflow: hidden;
+  }
+  .wrap { height: 100%; display: flex; align-items: center; justify-content: center; }
+  .card {
+    width: min(560px, 88vw); padding: 34px 30px 28px;
+    background: rgba(20,26,42,.86);
+    border: 1px solid rgba(120,160,255,.18);
+    border-radius: 18px;
+    box-shadow: 0 24px 60px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.06);
+    backdrop-filter: blur(6px);
+  }
+  h1 { margin: 0 0 6px; font-size: 21px; letter-spacing: .5px; font-weight: 600; }
+  .sub { margin: 0 0 22px; font-size: 12.5px; color: #8b96ad; }
+  .row { display: flex; gap: 12px; margin-top: 14px; }
+  button {
+    flex: 1; height: 46px; border-radius: 11px; border: 1px solid transparent;
+    font-size: 14.5px; font-weight: 600; letter-spacing: .3px; transition: .15s;
+  }
+  button:active { transform: translateY(1px); }
+  .primary { background: linear-gradient(180deg,#4d7cff,#3a5fe0); color: #fff; box-shadow: 0 6px 18px rgba(60,100,255,.35); }
+  .ghost { background: rgba(255,255,255,.06); color: #cdd6e8; border-color: rgba(255,255,255,.12); }
+  .ghost:disabled, .primary:disabled { opacity: .42; box-shadow: none; }
+  .bar { height: 6px; border-radius: 99px; background: rgba(255,255,255,.09); overflow: hidden; margin-top: 18px; }
+  .bar > i { display: block; height: 100%; width: 0; border-radius: 99px;
+    background: linear-gradient(90deg,#4d7cff,#63e6ff); transition: width .25s; }
+  .status { margin-top: 10px; font-size: 12.5px; color: #93a0b8; min-height: 18px; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 11px;
+    background: rgba(255,255,255,.08); color: #9fb0cc; margin-left: 8px; }
+  .ok { color: #55d38a; }
+  .err { color: #ff7b7b; }
+  .gm { margin-top: 18px; font-size: 12px; color: #6f7d96; text-align: center; }
+  .gm b { color: #8ea6d8; cursor: pointer; }
+
+  .mask { position: fixed; inset: 0; background: rgba(4,6,12,.72); display: none;
+    align-items: center; justify-content: center; z-index: 99; backdrop-filter: blur(3px); }
+  .mask.show { display: flex; }
+  .modal { width: min(520px, 86vw); background: #141a2a; border: 1px solid rgba(120,160,255,.25);
+    border-radius: 16px; padding: 26px 26px 20px; box-shadow: 0 20px 50px rgba(0,0,0,.6); }
+  .modal h2 { margin: 0 0 14px; font-size: 18px; color: #eaf1ff; }
+  .modal li { margin: 10px 0; font-size: 14px; line-height: 1.7; color: #c8d3e6; }
+  .modal b { color: #6ee7a8; }
+  .modal .warn { color: #ffcc66; }
+  .modal button { margin-top: 16px; width: 100%; height: 44px; border-radius: 10px; border: 0;
+    background: linear-gradient(180deg,#4d7cff,#3a5fe0); color: #fff; font-size: 15px; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>崩坏3 · 本地资源启动器 <span class="badge" id="cnt">0/1288</span></h1>
+    <p class="sub">首次启动需导入资源包（zip），完成后才能开始游戏。</p>
+
+    <div class="row">
+      <button class="primary" id="btnImport" onclick="pick()">导入资源包（zip）</button>
+    </div>
+
+    <div class="bar"><i id="bar"></i></div>
+    <div class="status" id="status">等待导入…</div>
+
+    <div class="row">
+      <button class="primary" id="btnStart" onclick="start()" disabled>开始游戏</button>
+      <button class="ghost" onclick="gm()">GM（预留）</button>
+    </div>
+
+    <div class="gm">资源目录：<b>files/StreamingAsb</b> · 校验 1288 个 <b>.unity3d</b></div>
+  </div>
+</div>
+
+<script>
+var MAX = 1288;
+
+var BH3UI = {
+  progress: function (pct, text) {
+    document.getElementById('bar').style.width = Math.max(0, Math.min(100, pct)) + '%';
+    document.getElementById('status').textContent = text || '';
+  },
+  done: function (ok, msg) {
+    var s = document.getElementById('status');
+    s.className = 'status ' + (ok ? 'ok' : 'err');
+    s.textContent = msg;
+    document.getElementById('bar').style.width = ok ? '100%' : '0';
+    if (ok) { refresh(); document.getElementById('guide').classList.add('show'); }
+  },
+  toast: function (msg) {
+    var s = document.getElementById('status');
+    s.className = 'status err';
+    s.textContent = msg;
+  },
+  gm: function (url) {
+    window.location.href = url;
+  },
+  // 点「开始游戏」后本界面立即切到 GM 页（游戏在另一个窗口）
+  gmNow: function () {
+    document.getElementById('status').className = 'status ok';
+    document.getElementById('status').textContent = '游戏已在新窗口启动，本窗口切换到 GM 页…';
+    setTimeout(function () { window.location.href = 'http://127.0.0.1:8899/gm'; }, 260);
+  }
+};
+
+function pick() {
+  if (window.BH3) BH3.pickZip();
+}
+
+function start() {
+  if (window.BH3) BH3.startGame();
+}
+
+function gm() {
+  if (window.BH3) BH3.openGm();
+}
+
+function refresh() {
+  var ready = window.BH3 ? BH3.isReady() : false;
+  var cnt = window.BH3 ? BH3.readyCount() : 0;
+  MAX = window.BH3 ? BH3.expect() : 1288;
+  document.getElementById('cnt').textContent = cnt + '/' + MAX;
+  document.getElementById('btnStart').disabled = !ready;
+  var s = document.getElementById('status');
+  if (ready) {
+    s.className = 'status ok';
+    s.textContent = '资源就绪，可以开始游戏';
+    document.getElementById('bar').style.width = '100%';
+    document.getElementById('btnImport').textContent = '重新导入资源包';
+  } else {
+    s.className = 'status';
+    s.textContent = '未检测到完整资源（' + cnt + '/' + MAX + '），请导入';
+  }
+}
+
+window.onload = refresh;
+</script>
+
+<div class="mask" id="guide">
+  <div class="modal">
+    <h2>资源导入完成</h2>
+    <ul style="padding-left:18px;margin:0">
+      <li>进入游戏后若弹出「下载资源」，<span class="warn">一定要选「下载 0MB 资源」</span></li>
+      <li>登录账号：<b>1</b>　密码：<b>1</b></li>
+    </ul>
+    <button onclick="document.getElementById('guide').classList.remove('show')">知道了</button>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,6404 @@
+{
+ "schema": 1,
+ "fixture": "bh30-full-max",
+ "uid": 10001,
+ "account_mode": "local-full",
+ "is_first_login": true,
+ "main": {
+  "nickname": "Captain",
+  "level": 80,
+  "exp": 0,
+  "hcoin": 999999,
+  "scoin": 999999,
+  "mcoin": 999999,
+  "stamina": 160,
+  "stamina_recover_left_time": 7200,
+  "stamina_recover_config_time": 7200,
+  "skill_point": 20,
+  "skill_point_limit": 20,
+  "assistant_avatar_id": 101,
+  "is_all": true
+ },
+ "avatar_list": [
+  {
+   "avatar_id": 101,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50009,
+    50019
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 11,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 101,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 103,
+       "level": 18
+      },
+      {
+       "sub_skill_id": 113,
+       "level": 60
+      }
+     ]
+    },
+    {
+     "skill_id": 12,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 102,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 104,
+       "level": 69
+      },
+      {
+       "sub_skill_id": 105,
+       "level": 56
+      }
+     ]
+    },
+    {
+     "skill_id": 13,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 106,
+       "level": 12
+      },
+      {
+       "sub_skill_id": 112,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 14,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 107,
+       "level": 60
+      },
+      {
+       "sub_skill_id": 108,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 114,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 15,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 109,
+       "level": 4
+      }
+     ]
+    },
+    {
+     "skill_id": 16,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 110,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 111,
+       "level": 20
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100000,
+   "stigmata_unique_id_1": 500000,
+   "stigmata_unique_id_2": 500001,
+   "stigmata_unique_id_3": 500002
+  },
+  {
+   "avatar_id": 102,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50004,
+    50019,
+    50040,
+    50045
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 21,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 201,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 202,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 216,
+       "level": 50
+      }
+     ]
+    },
+    {
+     "skill_id": 22,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 203,
+       "level": 50
+      },
+      {
+       "sub_skill_id": 204,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 205,
+       "level": 40
+      }
+     ]
+    },
+    {
+     "skill_id": 23,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 206,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 207,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 215,
+       "level": 5
+      }
+     ]
+    },
+    {
+     "skill_id": 24,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 208,
+       "level": 60
+      },
+      {
+       "sub_skill_id": 209,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 210,
+       "level": 20
+      }
+     ]
+    },
+    {
+     "skill_id": 25,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 211,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 26,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 212,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 213,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 214,
+       "level": 35
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100000,
+   "stigmata_unique_id_1": 500003,
+   "stigmata_unique_id_2": 500004,
+   "stigmata_unique_id_3": 500005
+  },
+  {
+   "avatar_id": 103,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50010,
+    50019,
+    50057
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 31,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 301,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 302,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 32,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 303,
+       "level": 15
+      },
+      {
+       "sub_skill_id": 304,
+       "level": 28
+      },
+      {
+       "sub_skill_id": 305,
+       "level": 75
+      }
+     ]
+    },
+    {
+     "skill_id": 33,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 306,
+       "level": 24
+      },
+      {
+       "sub_skill_id": 307,
+       "level": 5
+      },
+      {
+       "sub_skill_id": 308,
+       "level": 45
+      }
+     ]
+    },
+    {
+     "skill_id": 34,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 309,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 310,
+       "level": 50
+      },
+      {
+       "sub_skill_id": 313,
+       "level": 60
+      }
+     ]
+    },
+    {
+     "skill_id": 35,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 311,
+       "level": 2
+      }
+     ]
+    },
+    {
+     "skill_id": 36,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 312,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 314,
+       "level": 25
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100000,
+   "stigmata_unique_id_1": 500006,
+   "stigmata_unique_id_2": 500007,
+   "stigmata_unique_id_3": 500008
+  },
+  {
+   "avatar_id": 104,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50001,
+    50005,
+    50019
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 41,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 401,
+       "level": 40
+      },
+      {
+       "sub_skill_id": 402,
+       "level": 35
+      }
+     ]
+    },
+    {
+     "skill_id": 42,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 403,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 404,
+       "level": 5
+      },
+      {
+       "sub_skill_id": 412,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 43,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 405,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 413,
+       "level": 40
+      },
+      {
+       "sub_skill_id": 414,
+       "level": 5
+      }
+     ]
+    },
+    {
+     "skill_id": 44,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 406,
+       "level": 60
+      },
+      {
+       "sub_skill_id": 407,
+       "level": 73
+      },
+      {
+       "sub_skill_id": 408,
+       "level": 20
+      }
+     ]
+    },
+    {
+     "skill_id": 45,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 409,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 46,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 410,
+       "level": 26
+      },
+      {
+       "sub_skill_id": 411,
+       "level": 60
+      },
+      {
+       "sub_skill_id": 415,
+       "level": 5
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100000,
+   "stigmata_unique_id_1": 500009,
+   "stigmata_unique_id_2": 500010,
+   "stigmata_unique_id_3": 500011
+  },
+  {
+   "avatar_id": 111,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 261,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2601,
+       "level": 6
+      },
+      {
+       "sub_skill_id": 2602,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 2603,
+       "level": 40
+      }
+     ]
+    },
+    {
+     "skill_id": 262,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2604,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 2605,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 2606,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 263,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2607,
+       "level": 5
+      },
+      {
+       "sub_skill_id": 2608,
+       "level": 40
+      }
+     ]
+    },
+    {
+     "skill_id": 264,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2609,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 2610,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 2611,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 265,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2612,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 266,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2613,
+       "level": 4
+      },
+      {
+       "sub_skill_id": 2614,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 2615,
+       "level": 6
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100000,
+   "stigmata_unique_id_1": 500012,
+   "stigmata_unique_id_2": 500013,
+   "stigmata_unique_id_3": 500014
+  },
+  {
+   "avatar_id": 112,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50042,
+    50043
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 271,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2701,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 2703,
+       "level": 18
+      },
+      {
+       "sub_skill_id": 2713,
+       "level": 60
+      }
+     ]
+    },
+    {
+     "skill_id": 272,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2702,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 2704,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 2705,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 273,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2706,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 2712,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 274,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2707,
+       "level": 60
+      },
+      {
+       "sub_skill_id": 2708,
+       "level": 4
+      },
+      {
+       "sub_skill_id": 2714,
+       "level": 6
+      }
+     ]
+    },
+    {
+     "skill_id": 275,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2709,
+       "level": 4
+      }
+     ]
+    },
+    {
+     "skill_id": 276,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2710,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 2711,
+       "level": 20
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100000,
+   "stigmata_unique_id_1": 500015,
+   "stigmata_unique_id_2": 500016,
+   "stigmata_unique_id_3": 500017
+  },
+  {
+   "avatar_id": 113,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50067
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 341,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3401,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 3402,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 3403,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 342,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3404,
+       "level": 15
+      },
+      {
+       "sub_skill_id": 3405,
+       "level": 28
+      },
+      {
+       "sub_skill_id": 3406,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 343,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3407,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 3408,
+       "level": 4
+      },
+      {
+       "sub_skill_id": 3409,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 344,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3410,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 3411,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 3415,
+       "level": 60
+      }
+     ]
+    },
+    {
+     "skill_id": 345,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3412,
+       "level": 2
+      }
+     ]
+    },
+    {
+     "skill_id": 346,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3413,
+       "level": 6
+      },
+      {
+       "sub_skill_id": 3414,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 3416,
+       "level": 3
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100000,
+   "stigmata_unique_id_1": 500018,
+   "stigmata_unique_id_2": 500019,
+   "stigmata_unique_id_3": 500020
+  },
+  {
+   "avatar_id": 114,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50065
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 351,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3501,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 3502,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 3503,
+       "level": 10
+      }
+     ]
+    },
+    {
+     "skill_id": 352,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3504,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 3505,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 3506,
+       "level": 40
+      }
+     ]
+    },
+    {
+     "skill_id": 353,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3507,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 3508,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 3509,
+       "level": 5
+      }
+     ]
+    },
+    {
+     "skill_id": 354,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3510,
+       "level": 6
+      },
+      {
+       "sub_skill_id": 3511,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 3512,
+       "level": 4
+      }
+     ]
+    },
+    {
+     "skill_id": 355,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3513,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 356,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3514,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 3515,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 3516,
+       "level": 35
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100000,
+   "stigmata_unique_id_1": 500021,
+   "stigmata_unique_id_2": 500022,
+   "stigmata_unique_id_3": 500023
+  },
+  {
+   "avatar_id": 201,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50002,
+    50008,
+    50018,
+    50046
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 51,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 501,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 502,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 503,
+       "level": 28
+      }
+     ]
+    },
+    {
+     "skill_id": 52,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 504,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 505,
+       "level": 40
+      },
+      {
+       "sub_skill_id": 506,
+       "level": 1
+      }
+     ]
+    },
+    {
+     "skill_id": 53,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 507,
+       "level": 60
+      },
+      {
+       "sub_skill_id": 508,
+       "level": 5
+      },
+      {
+       "sub_skill_id": 514,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 54,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 509,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 510,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 511,
+       "level": 25
+      }
+     ]
+    },
+    {
+     "skill_id": 55,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 512,
+       "level": 4
+      }
+     ]
+    },
+    {
+     "skill_id": 56,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 513,
+       "level": 70
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100004,
+   "stigmata_unique_id_1": 500024,
+   "stigmata_unique_id_2": 500025,
+   "stigmata_unique_id_3": 500026
+  },
+  {
+   "avatar_id": 202,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50018,
+    50050,
+    50071
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 61,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 601,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 602,
+       "level": 40
+      }
+     ]
+    },
+    {
+     "skill_id": 62,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 603,
+       "level": 60
+      },
+      {
+       "sub_skill_id": 604,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 605,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 63,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 606,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 607,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 608,
+       "level": 14
+      }
+     ]
+    },
+    {
+     "skill_id": 64,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 609,
+       "level": 15
+      },
+      {
+       "sub_skill_id": 610,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 611,
+       "level": 5
+      }
+     ]
+    },
+    {
+     "skill_id": 65,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 612,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 66,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 613,
+       "level": 60
+      },
+      {
+       "sub_skill_id": 614,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 615,
+       "level": 30
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100004,
+   "stigmata_unique_id_1": 500027,
+   "stigmata_unique_id_2": 500028,
+   "stigmata_unique_id_3": 500029
+  },
+  {
+   "avatar_id": 203,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50016,
+    50018,
+    50033,
+    50073
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 71,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 701,
+       "level": 40
+      },
+      {
+       "sub_skill_id": 702,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 712,
+       "level": 50
+      }
+     ]
+    },
+    {
+     "skill_id": 72,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 703,
+       "level": 5
+      },
+      {
+       "sub_skill_id": 704,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 705,
+       "level": 60
+      }
+     ]
+    },
+    {
+     "skill_id": 73,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 706,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 707,
+       "level": 75
+      },
+      {
+       "sub_skill_id": 708,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 74,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 709,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 710,
+       "level": 50
+      }
+     ]
+    },
+    {
+     "skill_id": 75,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 711,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 76,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 713,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 714,
+       "level": 28
+      },
+      {
+       "sub_skill_id": 715,
+       "level": 10
+      }
+     ]
+    },
+    {
+     "skill_id": 401,
+     "sub_skill_list": []
+    },
+    {
+     "skill_id": 402,
+     "sub_skill_list": []
+    },
+    {
+     "skill_id": 403,
+     "sub_skill_list": []
+    },
+    {
+     "skill_id": 404,
+     "sub_skill_list": []
+    },
+    {
+     "skill_id": 406,
+     "sub_skill_list": []
+    }
+   ],
+   "weapon_unique_id": 100004,
+   "stigmata_unique_id_1": 500030,
+   "stigmata_unique_id_2": 500031,
+   "stigmata_unique_id_3": 500032
+  },
+  {
+   "avatar_id": 204,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50011,
+    50018,
+    50058,
+    50063,
+    50072
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 81,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 801,
+       "level": 65
+      },
+      {
+       "sub_skill_id": 802,
+       "level": 75
+      },
+      {
+       "sub_skill_id": 814,
+       "level": 28
+      }
+     ]
+    },
+    {
+     "skill_id": 82,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 803,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 804,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 805,
+       "level": 40
+      }
+     ]
+    },
+    {
+     "skill_id": 83,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 806,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 807,
+       "level": 20
+      }
+     ]
+    },
+    {
+     "skill_id": 84,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 808,
+       "level": 50
+      },
+      {
+       "sub_skill_id": 809,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 813,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 85,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 810,
+       "level": 2
+      }
+     ]
+    },
+    {
+     "skill_id": 86,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 811,
+       "level": 60
+      },
+      {
+       "sub_skill_id": 812,
+       "level": 15
+      },
+      {
+       "sub_skill_id": 815,
+       "level": 15
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100004,
+   "stigmata_unique_id_1": 500033,
+   "stigmata_unique_id_2": 500034,
+   "stigmata_unique_id_3": 500035
+  },
+  {
+   "avatar_id": 211,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50023,
+    50031,
+    50034,
+    50056,
+    50060
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 171,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1701,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1702,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 1703,
+       "level": 10
+      }
+     ]
+    },
+    {
+     "skill_id": 172,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1704,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 1705,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 1706,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 173,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1707,
+       "level": 6
+      },
+      {
+       "sub_skill_id": 1708,
+       "level": 5
+      }
+     ]
+    },
+    {
+     "skill_id": 174,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1709,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 1710,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 175,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1712,
+       "level": 4
+      }
+     ]
+    },
+    {
+     "skill_id": 176,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1711,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 1713,
+       "level": 4
+      },
+      {
+       "sub_skill_id": 1714,
+       "level": 30
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100004,
+   "stigmata_unique_id_1": 500036,
+   "stigmata_unique_id_2": 500037,
+   "stigmata_unique_id_3": 500038
+  },
+  {
+   "avatar_id": 212,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50024,
+    50031,
+    50051
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 181,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1804,
+       "level": 40
+      },
+      {
+       "sub_skill_id": 1813,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 1815,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 182,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1807,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 1809,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 1810,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 183,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1805,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 1806,
+       "level": 4
+      },
+      {
+       "sub_skill_id": 1808,
+       "level": 14
+      }
+     ]
+    },
+    {
+     "skill_id": 184,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1811,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 1812,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 1814,
+       "level": 6
+      }
+     ]
+    },
+    {
+     "skill_id": 185,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1801,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 186,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1802,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1803,
+       "level": 6
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100004,
+   "stigmata_unique_id_1": 500039,
+   "stigmata_unique_id_2": 500040,
+   "stigmata_unique_id_3": 500041
+  },
+  {
+   "avatar_id": 213,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50039,
+    50061
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 251,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2504,
+       "level": 40
+      },
+      {
+       "sub_skill_id": 2513,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 2515,
+       "level": 6
+      }
+     ]
+    },
+    {
+     "skill_id": 252,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2506,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 2507,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 2510,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 253,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2505,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 2508,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 254,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2509,
+       "level": 4
+      },
+      {
+       "sub_skill_id": 2511,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 2512,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 255,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2501,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 256,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2502,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 2503,
+       "level": 28
+      },
+      {
+       "sub_skill_id": 2514,
+       "level": 10
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100004,
+   "stigmata_unique_id_1": 500042,
+   "stigmata_unique_id_2": 500043,
+   "stigmata_unique_id_3": 500044
+  },
+  {
+   "avatar_id": 301,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50003,
+    50020,
+    50044,
+    50055
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 91,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 901,
+       "level": 68
+      },
+      {
+       "sub_skill_id": 902,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 914,
+       "level": 25
+      }
+     ]
+    },
+    {
+     "skill_id": 92,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 903,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 904,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 93,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 905,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 906,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 913,
+       "level": 25
+      }
+     ]
+    },
+    {
+     "skill_id": 94,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 907,
+       "level": 69
+      },
+      {
+       "sub_skill_id": 908,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 909,
+       "level": 20
+      }
+     ]
+    },
+    {
+     "skill_id": 95,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 910,
+       "level": 4
+      }
+     ]
+    },
+    {
+     "skill_id": 96,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 911,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 912,
+       "level": 40
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100008,
+   "stigmata_unique_id_1": 500045,
+   "stigmata_unique_id_2": 500046,
+   "stigmata_unique_id_3": 500047
+  },
+  {
+   "avatar_id": 302,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50015,
+    50020,
+    50022,
+    50032,
+    50076
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 111,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1101,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 1102,
+       "level": 20
+      }
+     ]
+    },
+    {
+     "skill_id": 112,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1103,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 1104,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 113,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1105,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1106,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1107,
+       "level": 20
+      }
+     ]
+    },
+    {
+     "skill_id": 114,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1108,
+       "level": 50
+      },
+      {
+       "sub_skill_id": 1109,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 1110,
+       "level": 15
+      }
+     ]
+    },
+    {
+     "skill_id": 115,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1111,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 116,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1112,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 1113,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1114,
+       "level": 20
+      }
+     ]
+    },
+    {
+     "skill_id": 411,
+     "sub_skill_list": []
+    },
+    {
+     "skill_id": 412,
+     "sub_skill_list": []
+    },
+    {
+     "skill_id": 413,
+     "sub_skill_list": []
+    },
+    {
+     "skill_id": 414,
+     "sub_skill_list": []
+    },
+    {
+     "skill_id": 416,
+     "sub_skill_list": []
+    }
+   ],
+   "weapon_unique_id": 100008,
+   "stigmata_unique_id_1": 500048,
+   "stigmata_unique_id_2": 500049,
+   "stigmata_unique_id_3": 500050
+  },
+  {
+   "avatar_id": 303,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50006,
+    50020,
+    50035
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 101,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1001,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 1002,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1014,
+       "level": 20
+      }
+     ]
+    },
+    {
+     "skill_id": 102,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1003,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1004,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 103,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1005,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1006,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 1007,
+       "level": 35
+      }
+     ]
+    },
+    {
+     "skill_id": 104,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1008,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 1009,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 105,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1010,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 106,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1011,
+       "level": 60
+      },
+      {
+       "sub_skill_id": 1012,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 1013,
+       "level": 25
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100008,
+   "stigmata_unique_id_1": 500051,
+   "stigmata_unique_id_2": 500052,
+   "stigmata_unique_id_3": 500053
+  },
+  {
+   "avatar_id": 304,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50012,
+    50020,
+    50059
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 121,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1201,
+       "level": 79
+      },
+      {
+       "sub_skill_id": 1202,
+       "level": 20
+      }
+     ]
+    },
+    {
+     "skill_id": 122,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1203,
+       "level": 75
+      },
+      {
+       "sub_skill_id": 1204,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1205,
+       "level": 25
+      }
+     ]
+    },
+    {
+     "skill_id": 123,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1206,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1207,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 1214,
+       "level": 20
+      }
+     ]
+    },
+    {
+     "skill_id": 124,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1208,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1209,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1210,
+       "level": 25
+      }
+     ]
+    },
+    {
+     "skill_id": 125,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1211,
+       "level": 2
+      },
+      {
+       "sub_skill_id": 1212,
+       "level": 12
+      }
+     ]
+    },
+    {
+     "skill_id": 126,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1213,
+       "level": 20
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100008,
+   "stigmata_unique_id_1": 500054,
+   "stigmata_unique_id_2": 500055,
+   "stigmata_unique_id_3": 500056
+  },
+  {
+   "avatar_id": 311,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50036,
+    50037,
+    50070
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 231,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2301,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 2302,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 232,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2303,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 2304,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 2315,
+       "level": 10
+      }
+     ]
+    },
+    {
+     "skill_id": 233,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2305,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 2306,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 2307,
+       "level": 20
+      }
+     ]
+    },
+    {
+     "skill_id": 234,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2308,
+       "level": 4
+      },
+      {
+       "sub_skill_id": 2309,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 2310,
+       "level": 10
+      }
+     ]
+    },
+    {
+     "skill_id": 235,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2311,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 236,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2312,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 2313,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 2314,
+       "level": 6
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100008,
+   "stigmata_unique_id_1": 500057,
+   "stigmata_unique_id_2": 500058,
+   "stigmata_unique_id_3": 500059
+  },
+  {
+   "avatar_id": 312,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 241,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2401,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 2402,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 2403,
+       "level": 4
+      }
+     ]
+    },
+    {
+     "skill_id": 242,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2404,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 2405,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 243,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2406,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 2407,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 2408,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 244,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2409,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 2410,
+       "level": 6
+      }
+     ]
+    },
+    {
+     "skill_id": 245,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2411,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 246,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2412,
+       "level": 60
+      },
+      {
+       "sub_skill_id": 2413,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 2414,
+       "level": 6
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100008,
+   "stigmata_unique_id_1": 500060,
+   "stigmata_unique_id_2": 500061,
+   "stigmata_unique_id_3": 500062
+  },
+  {
+   "avatar_id": 401,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50029,
+    50041
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 131,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1301,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 1302,
+       "level": 20
+      }
+     ]
+    },
+    {
+     "skill_id": 132,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1303,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 1304,
+       "level": 57
+      }
+     ]
+    },
+    {
+     "skill_id": 133,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1305,
+       "level": 24
+      },
+      {
+       "sub_skill_id": 1306,
+       "level": 28
+      },
+      {
+       "sub_skill_id": 1307,
+       "level": 25
+      }
+     ]
+    },
+    {
+     "skill_id": 134,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1308,
+       "level": 65
+      },
+      {
+       "sub_skill_id": 1309,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 1310,
+       "level": 21
+      }
+     ]
+    },
+    {
+     "skill_id": 135,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1311,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 136,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1312,
+       "level": 40
+      },
+      {
+       "sub_skill_id": 1313,
+       "level": 30
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100012,
+   "stigmata_unique_id_1": 500063,
+   "stigmata_unique_id_2": 500064,
+   "stigmata_unique_id_3": 500065
+  },
+  {
+   "avatar_id": 402,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50014,
+    50017,
+    50029,
+    50054
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 141,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1401,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 1402,
+       "level": 18
+      },
+      {
+       "sub_skill_id": 1403,
+       "level": 21
+      }
+     ]
+    },
+    {
+     "skill_id": 142,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1404,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1405,
+       "level": 38
+      },
+      {
+       "sub_skill_id": 1406,
+       "level": 19
+      }
+     ]
+    },
+    {
+     "skill_id": 143,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1407,
+       "level": 37
+      },
+      {
+       "sub_skill_id": 1408,
+       "level": 17
+      }
+     ]
+    },
+    {
+     "skill_id": 144,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1409,
+       "level": 60
+      },
+      {
+       "sub_skill_id": 1410,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 1411,
+       "level": 15
+      }
+     ]
+    },
+    {
+     "skill_id": 145,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1412,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 146,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1413,
+       "level": 24
+      },
+      {
+       "sub_skill_id": 1414,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1415,
+       "level": 25
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100012,
+   "stigmata_unique_id_1": 500066,
+   "stigmata_unique_id_2": 500067,
+   "stigmata_unique_id_3": 500068
+  },
+  {
+   "avatar_id": 403,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50007,
+    50029
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 151,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1501,
+       "level": 60
+      },
+      {
+       "sub_skill_id": 1502,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 1503,
+       "level": 25
+      }
+     ]
+    },
+    {
+     "skill_id": 152,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1504,
+       "level": 22
+      },
+      {
+       "sub_skill_id": 1505,
+       "level": 25
+      }
+     ]
+    },
+    {
+     "skill_id": 153,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1506,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 1507,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 154,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1508,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 1509,
+       "level": 20
+      }
+     ]
+    },
+    {
+     "skill_id": 155,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1510,
+       "level": 4
+      }
+     ]
+    },
+    {
+     "skill_id": 156,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1511,
+       "level": 19
+      },
+      {
+       "sub_skill_id": 1512,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 1513,
+       "level": 24
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100012,
+   "stigmata_unique_id_1": 500069,
+   "stigmata_unique_id_2": 500070,
+   "stigmata_unique_id_3": 500071
+  },
+  {
+   "avatar_id": 404,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50013,
+    50029
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 161,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1601,
+       "level": 75
+      },
+      {
+       "sub_skill_id": 1602,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 1616,
+       "level": 15
+      }
+     ]
+    },
+    {
+     "skill_id": 162,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1603,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 1604,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 1605,
+       "level": 27
+      }
+     ]
+    },
+    {
+     "skill_id": 163,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1606,
+       "level": 45
+      },
+      {
+       "sub_skill_id": 1607,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 1608,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 164,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1609,
+       "level": 18
+      },
+      {
+       "sub_skill_id": 1610,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 1611,
+       "level": 15
+      }
+     ]
+    },
+    {
+     "skill_id": 165,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1612,
+       "level": 2
+      }
+     ]
+    },
+    {
+     "skill_id": 166,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1613,
+       "level": 31
+      },
+      {
+       "sub_skill_id": 1614,
+       "level": 18
+      },
+      {
+       "sub_skill_id": 1615,
+       "level": 20
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100012,
+   "stigmata_unique_id_1": 500072,
+   "stigmata_unique_id_2": 500073,
+   "stigmata_unique_id_3": 500074
+  },
+  {
+   "avatar_id": 411,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50066
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 331,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3302,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 3303,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 3314,
+       "level": 60
+      }
+     ]
+    },
+    {
+     "skill_id": 332,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3301,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 3304,
+       "level": 22
+      },
+      {
+       "sub_skill_id": 3305,
+       "level": 25
+      }
+     ]
+    },
+    {
+     "skill_id": 333,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3306,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 3307,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 334,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3308,
+       "level": 6
+      },
+      {
+       "sub_skill_id": 3309,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 3310,
+       "level": 4
+      }
+     ]
+    },
+    {
+     "skill_id": 335,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3311,
+       "level": 4
+      }
+     ]
+    },
+    {
+     "skill_id": 336,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3312,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 3313,
+       "level": 6
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100012,
+   "stigmata_unique_id_1": 500075,
+   "stigmata_unique_id_2": 500076,
+   "stigmata_unique_id_3": 500077
+  },
+  {
+   "avatar_id": 412,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50074
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 371,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3701,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 3702,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 372,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3703,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 3704,
+       "level": 6
+      },
+      {
+       "sub_skill_id": 3705,
+       "level": 6
+      }
+     ]
+    },
+    {
+     "skill_id": 373,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3706,
+       "level": 37
+      },
+      {
+       "sub_skill_id": 3707,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 3715,
+       "level": 6
+      }
+     ]
+    },
+    {
+     "skill_id": 374,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3708,
+       "level": 4
+      },
+      {
+       "sub_skill_id": 3709,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 3714,
+       "level": 15
+      }
+     ]
+    },
+    {
+     "skill_id": 375,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3710,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 376,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3711,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 3712,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 3713,
+       "level": 8
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100012,
+   "stigmata_unique_id_1": 500078,
+   "stigmata_unique_id_2": 500079,
+   "stigmata_unique_id_3": 500080
+  },
+  {
+   "avatar_id": 501,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50021,
+    50025,
+    50030,
+    50048,
+    50053
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 191,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1901,
+       "level": 75
+      },
+      {
+       "sub_skill_id": 1902,
+       "level": 18
+      },
+      {
+       "sub_skill_id": 1903,
+       "level": 25
+      }
+     ]
+    },
+    {
+     "skill_id": 192,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1904,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 1905,
+       "level": 32
+      },
+      {
+       "sub_skill_id": 1906,
+       "level": 17
+      }
+     ]
+    },
+    {
+     "skill_id": 193,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1907,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 1908,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 1909,
+       "level": 15
+      }
+     ]
+    },
+    {
+     "skill_id": 194,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1910,
+       "level": 15
+      },
+      {
+       "sub_skill_id": 1911,
+       "level": 24
+      }
+     ]
+    },
+    {
+     "skill_id": 195,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1912,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 196,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 1913,
+       "level": 13
+      },
+      {
+       "sub_skill_id": 1914,
+       "level": 32
+      },
+      {
+       "sub_skill_id": 1915,
+       "level": 18
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100047,
+   "stigmata_unique_id_1": 500081,
+   "stigmata_unique_id_2": 500082,
+   "stigmata_unique_id_3": 500083
+  },
+  {
+   "avatar_id": 502,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50026,
+    50027,
+    50030,
+    50069
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 201,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2001,
+       "level": 34
+      },
+      {
+       "sub_skill_id": 2002,
+       "level": 16
+      },
+      {
+       "sub_skill_id": 2015,
+       "level": 17
+      }
+     ]
+    },
+    {
+     "skill_id": 202,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2003,
+       "level": 26
+      },
+      {
+       "sub_skill_id": 2004,
+       "level": 31
+      },
+      {
+       "sub_skill_id": 2005,
+       "level": 18
+      }
+     ]
+    },
+    {
+     "skill_id": 203,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2006,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 2007,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 2008,
+       "level": 18
+      }
+     ]
+    },
+    {
+     "skill_id": 204,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2009,
+       "level": 34
+      },
+      {
+       "sub_skill_id": 2010,
+       "level": 14
+      },
+      {
+       "sub_skill_id": 2016,
+       "level": 14
+      }
+     ]
+    },
+    {
+     "skill_id": 205,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2011,
+       "level": 2
+      }
+     ]
+    },
+    {
+     "skill_id": 206,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2012,
+       "level": 17
+      },
+      {
+       "sub_skill_id": 2013,
+       "level": 60
+      },
+      {
+       "sub_skill_id": 2014,
+       "level": 32
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100047,
+   "stigmata_unique_id_1": 500084,
+   "stigmata_unique_id_2": 500085,
+   "stigmata_unique_id_3": 500086
+  },
+  {
+   "avatar_id": 503,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50028,
+    50030,
+    50049
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 211,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2101,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 2102,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 2103,
+       "level": 17
+      }
+     ]
+    },
+    {
+     "skill_id": 212,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2104,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 2105,
+       "level": 24
+      },
+      {
+       "sub_skill_id": 2106,
+       "level": 50
+      }
+     ]
+    },
+    {
+     "skill_id": 213,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2107,
+       "level": 32
+      },
+      {
+       "sub_skill_id": 2108,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 214,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2109,
+       "level": 18
+      },
+      {
+       "sub_skill_id": 2110,
+       "level": 21
+      },
+      {
+       "sub_skill_id": 2111,
+       "level": 15
+      }
+     ]
+    },
+    {
+     "skill_id": 215,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2112,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 216,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2113,
+       "level": 28
+      },
+      {
+       "sub_skill_id": 2114,
+       "level": 13
+      },
+      {
+       "sub_skill_id": 2115,
+       "level": 34
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100047,
+   "stigmata_unique_id_1": 500087,
+   "stigmata_unique_id_2": 500088,
+   "stigmata_unique_id_3": 500089
+  },
+  {
+   "avatar_id": 504,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50038,
+    50064,
+    50078
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 221,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2201,
+       "level": 75
+      },
+      {
+       "sub_skill_id": 2202,
+       "level": 25
+      }
+     ]
+    },
+    {
+     "skill_id": 222,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2203,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 2204,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 2205,
+       "level": 27
+      }
+     ]
+    },
+    {
+     "skill_id": 223,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2206,
+       "level": 45
+      },
+      {
+       "sub_skill_id": 2207,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 2208,
+       "level": 30
+      }
+     ]
+    },
+    {
+     "skill_id": 224,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2209,
+       "level": 18
+      },
+      {
+       "sub_skill_id": 2210,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 2211,
+       "level": 15
+      }
+     ]
+    },
+    {
+     "skill_id": 225,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2212,
+       "level": 2
+      }
+     ]
+    },
+    {
+     "skill_id": 226,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2213,
+       "level": 31
+      },
+      {
+       "sub_skill_id": 2214,
+       "level": 18
+      },
+      {
+       "sub_skill_id": 2215,
+       "level": 20
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100047,
+   "stigmata_unique_id_1": 500090,
+   "stigmata_unique_id_2": 500091,
+   "stigmata_unique_id_3": 500092
+  },
+  {
+   "avatar_id": 511,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50062
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 321,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3201,
+       "level": 75
+      },
+      {
+       "sub_skill_id": 3202,
+       "level": 8
+      },
+      {
+       "sub_skill_id": 3203,
+       "level": 6
+      }
+     ]
+    },
+    {
+     "skill_id": 322,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3204,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 3205,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 3206,
+       "level": 8
+      }
+     ]
+    },
+    {
+     "skill_id": 323,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3207,
+       "level": 35
+      },
+      {
+       "sub_skill_id": 3208,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 3209,
+       "level": 4
+      }
+     ]
+    },
+    {
+     "skill_id": 324,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3210,
+       "level": 6
+      },
+      {
+       "sub_skill_id": 3211,
+       "level": 10
+      }
+     ]
+    },
+    {
+     "skill_id": 325,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3212,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 326,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3213,
+       "level": 13
+      },
+      {
+       "sub_skill_id": 3214,
+       "level": 32
+      },
+      {
+       "sub_skill_id": 3215,
+       "level": 8
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100047,
+   "stigmata_unique_id_1": 500093,
+   "stigmata_unique_id_2": 500094,
+   "stigmata_unique_id_3": 500095
+  },
+  {
+   "avatar_id": 601,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50047
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 281,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2801,
+       "level": 31
+      },
+      {
+       "sub_skill_id": 2802,
+       "level": 11
+      },
+      {
+       "sub_skill_id": 2803,
+       "level": 51
+      }
+     ]
+    },
+    {
+     "skill_id": 282,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2804,
+       "level": 16
+      },
+      {
+       "sub_skill_id": 2805,
+       "level": 36
+      },
+      {
+       "sub_skill_id": 2806,
+       "level": 21
+      }
+     ]
+    },
+    {
+     "skill_id": 283,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2807,
+       "level": 11
+      },
+      {
+       "sub_skill_id": 2808,
+       "level": 21
+      },
+      {
+       "sub_skill_id": 2809,
+       "level": 21
+      }
+     ]
+    },
+    {
+     "skill_id": 284,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2810,
+       "level": 21
+      },
+      {
+       "sub_skill_id": 2811,
+       "level": 51
+      }
+     ]
+    },
+    {
+     "skill_id": 285,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2812,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 286,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2813,
+       "level": 21
+      },
+      {
+       "sub_skill_id": 2814,
+       "level": 31
+      },
+      {
+       "sub_skill_id": 2815,
+       "level": 71
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100077,
+   "stigmata_unique_id_1": 500096,
+   "stigmata_unique_id_2": 500097,
+   "stigmata_unique_id_3": 500098
+  },
+  {
+   "avatar_id": 602,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 291,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2901,
+       "level": 51
+      },
+      {
+       "sub_skill_id": 2902,
+       "level": 21
+      },
+      {
+       "sub_skill_id": 2903,
+       "level": 21
+      }
+     ]
+    },
+    {
+     "skill_id": 292,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2904,
+       "level": 26
+      },
+      {
+       "sub_skill_id": 2905,
+       "level": 31
+      },
+      {
+       "sub_skill_id": 2906,
+       "level": 51
+      }
+     ]
+    },
+    {
+     "skill_id": 293,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2907,
+       "level": 21
+      },
+      {
+       "sub_skill_id": 2908,
+       "level": 16
+      }
+     ]
+    },
+    {
+     "skill_id": 294,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2909,
+       "level": 21
+      },
+      {
+       "sub_skill_id": 2910,
+       "level": 61
+      },
+      {
+       "sub_skill_id": 2911,
+       "level": 21
+      }
+     ]
+    },
+    {
+     "skill_id": 295,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2912,
+       "level": 2
+      }
+     ]
+    },
+    {
+     "skill_id": 296,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 2913,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 2914,
+       "level": 31
+      },
+      {
+       "sub_skill_id": 2915,
+       "level": 51
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100077,
+   "stigmata_unique_id_1": 500099,
+   "stigmata_unique_id_2": 500100,
+   "stigmata_unique_id_3": 500101
+  },
+  {
+   "avatar_id": 603,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50052,
+    50075
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 301,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3001,
+       "level": 31
+      },
+      {
+       "sub_skill_id": 3002,
+       "level": 11
+      },
+      {
+       "sub_skill_id": 3003,
+       "level": 51
+      }
+     ]
+    },
+    {
+     "skill_id": 302,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3004,
+       "level": 16
+      },
+      {
+       "sub_skill_id": 3005,
+       "level": 36
+      },
+      {
+       "sub_skill_id": 3006,
+       "level": 21
+      }
+     ]
+    },
+    {
+     "skill_id": 303,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3007,
+       "level": 11
+      },
+      {
+       "sub_skill_id": 3008,
+       "level": 21
+      }
+     ]
+    },
+    {
+     "skill_id": 304,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3009,
+       "level": 21
+      },
+      {
+       "sub_skill_id": 3010,
+       "level": 21
+      },
+      {
+       "sub_skill_id": 3011,
+       "level": 51
+      }
+     ]
+    },
+    {
+     "skill_id": 305,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3012,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 306,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3013,
+       "level": 21
+      },
+      {
+       "sub_skill_id": 3014,
+       "level": 31
+      },
+      {
+       "sub_skill_id": 3015,
+       "level": 31
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100077,
+   "stigmata_unique_id_1": 500102,
+   "stigmata_unique_id_2": 500103,
+   "stigmata_unique_id_3": 500104
+  },
+  {
+   "avatar_id": 604,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 311,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3101,
+       "level": 61
+      },
+      {
+       "sub_skill_id": 3102,
+       "level": 21
+      },
+      {
+       "sub_skill_id": 3103,
+       "level": 16
+      }
+     ]
+    },
+    {
+     "skill_id": 312,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3104,
+       "level": 26
+      },
+      {
+       "sub_skill_id": 3105,
+       "level": 26
+      },
+      {
+       "sub_skill_id": 3106,
+       "level": 51
+      }
+     ]
+    },
+    {
+     "skill_id": 313,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3107,
+       "level": 21
+      },
+      {
+       "sub_skill_id": 3108,
+       "level": 11
+      }
+     ]
+    },
+    {
+     "skill_id": 314,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3109,
+       "level": 21
+      },
+      {
+       "sub_skill_id": 3110,
+       "level": 51
+      },
+      {
+       "sub_skill_id": 3111,
+       "level": 21
+      }
+     ]
+    },
+    {
+     "skill_id": 315,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3112,
+       "level": 2
+      }
+     ]
+    },
+    {
+     "skill_id": 316,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3113,
+       "level": 26
+      },
+      {
+       "sub_skill_id": 3114,
+       "level": 31
+      },
+      {
+       "sub_skill_id": 3115,
+       "level": 26
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100077,
+   "stigmata_unique_id_1": 500105,
+   "stigmata_unique_id_2": 500106,
+   "stigmata_unique_id_3": 500107
+  },
+  {
+   "avatar_id": 702,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 381,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3801,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 3802,
+       "level": 70
+      }
+     ]
+    },
+    {
+     "skill_id": 382,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3803,
+       "level": 73
+      },
+      {
+       "sub_skill_id": 3804,
+       "level": 24
+      },
+      {
+       "sub_skill_id": 3805,
+       "level": 16
+      }
+     ]
+    },
+    {
+     "skill_id": 383,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3810,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 3811,
+       "level": 27
+      },
+      {
+       "sub_skill_id": 3812,
+       "level": 33
+      }
+     ]
+    },
+    {
+     "skill_id": 384,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3806,
+       "level": 18
+      },
+      {
+       "sub_skill_id": 3807,
+       "level": 15
+      },
+      {
+       "sub_skill_id": 3808,
+       "level": 20
+      }
+     ]
+    },
+    {
+     "skill_id": 385,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3809,
+       "level": 2
+      }
+     ]
+    },
+    {
+     "skill_id": 386,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3813,
+       "level": 6
+      },
+      {
+       "sub_skill_id": 3814,
+       "level": 10
+      },
+      {
+       "sub_skill_id": 3815,
+       "level": 10
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100096,
+   "stigmata_unique_id_1": 500108,
+   "stigmata_unique_id_2": 500109,
+   "stigmata_unique_id_3": 500110
+  },
+  {
+   "avatar_id": 703,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [
+    50068,
+    50077
+   ],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 361,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3601,
+       "level": 30
+      },
+      {
+       "sub_skill_id": 3602,
+       "level": 70
+      }
+     ]
+    },
+    {
+     "skill_id": 362,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3603,
+       "level": 73
+      },
+      {
+       "sub_skill_id": 3604,
+       "level": 24
+      },
+      {
+       "sub_skill_id": 3610,
+       "level": 25
+      }
+     ]
+    },
+    {
+     "skill_id": 363,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3605,
+       "level": 16
+      },
+      {
+       "sub_skill_id": 3606,
+       "level": 18
+      }
+     ]
+    },
+    {
+     "skill_id": 364,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3607,
+       "level": 21
+      },
+      {
+       "sub_skill_id": 3608,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 3609,
+       "level": 66
+      }
+     ]
+    },
+    {
+     "skill_id": 365,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3613,
+       "level": 3
+      }
+     ]
+    },
+    {
+     "skill_id": 366,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3611,
+       "level": 27
+      },
+      {
+       "sub_skill_id": 3612,
+       "level": 33
+      },
+      {
+       "sub_skill_id": 3614,
+       "level": 10
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100096,
+   "stigmata_unique_id_1": 500111,
+   "stigmata_unique_id_2": 500112,
+   "stigmata_unique_id_3": 500113
+  },
+  {
+   "avatar_id": 704,
+   "star": 5,
+   "level": 80,
+   "exp": 0,
+   "touch_goodfeel": 0,
+   "stage_goodfeel": 0,
+   "dress_list": [],
+   "dress_id": 0,
+   "skill_list": [
+    {
+     "skill_id": 391,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3901,
+       "level": 70
+      },
+      {
+       "sub_skill_id": 3902,
+       "level": 15
+      },
+      {
+       "sub_skill_id": 3912,
+       "level": 33
+      }
+     ]
+    },
+    {
+     "skill_id": 392,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3903,
+       "level": 73
+      },
+      {
+       "sub_skill_id": 3904,
+       "level": 24
+      },
+      {
+       "sub_skill_id": 3905,
+       "level": 16
+      }
+     ]
+    },
+    {
+     "skill_id": 393,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3906,
+       "level": 18
+      },
+      {
+       "sub_skill_id": 3907,
+       "level": 15
+      }
+     ]
+    },
+    {
+     "skill_id": 394,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3909,
+       "level": 20
+      },
+      {
+       "sub_skill_id": 3910,
+       "level": 25
+      },
+      {
+       "sub_skill_id": 3914,
+       "level": 10
+      }
+     ]
+    },
+    {
+     "skill_id": 395,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3911,
+       "level": 2
+      }
+     ]
+    },
+    {
+     "skill_id": 396,
+     "sub_skill_list": [
+      {
+       "sub_skill_id": 3908,
+       "level": 5
+      },
+      {
+       "sub_skill_id": 3913,
+       "level": 6
+      },
+      {
+       "sub_skill_id": 3915,
+       "level": 3
+      }
+     ]
+    }
+   ],
+   "weapon_unique_id": 100096,
+   "stigmata_unique_id_1": 500114,
+   "stigmata_unique_id_2": 500115,
+   "stigmata_unique_id_3": 500116
+  }
+ ],
+ "weapon_list": [
+  {
+   "unique_id": 100000,
+   "id": 20028,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100001,
+   "id": 20032,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100002,
+   "id": 20036,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100003,
+   "id": 20040,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100004,
+   "id": 20068,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100005,
+   "id": 20072,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100006,
+   "id": 20076,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100007,
+   "id": 20080,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100008,
+   "id": 20108,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100009,
+   "id": 20112,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100010,
+   "id": 20116,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100011,
+   "id": 20120,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100012,
+   "id": 20148,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100013,
+   "id": 20152,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100014,
+   "id": 20156,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100015,
+   "id": 20160,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100016,
+   "id": 20216,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100017,
+   "id": 20220,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100018,
+   "id": 20237,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100019,
+   "id": 20241,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100020,
+   "id": 20258,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100021,
+   "id": 20262,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100022,
+   "id": 20269,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100023,
+   "id": 20273,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100024,
+   "id": 20280,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100025,
+   "id": 20284,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100026,
+   "id": 20291,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100027,
+   "id": 20295,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100028,
+   "id": 20309,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100029,
+   "id": 20328,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100030,
+   "id": 20332,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100031,
+   "id": 20345,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100032,
+   "id": 20349,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100033,
+   "id": 20356,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100034,
+   "id": 20360,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100035,
+   "id": 20367,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100036,
+   "id": 20371,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100037,
+   "id": 20378,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100038,
+   "id": 20391,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100039,
+   "id": 20398,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100040,
+   "id": 20405,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100041,
+   "id": 20409,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100042,
+   "id": 20413,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100043,
+   "id": 20417,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100044,
+   "id": 20421,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100045,
+   "id": 20425,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100046,
+   "id": 20429,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100047,
+   "id": 20463,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100048,
+   "id": 20467,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100049,
+   "id": 20478,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100050,
+   "id": 20482,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100051,
+   "id": 20486,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100052,
+   "id": 20490,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100053,
+   "id": 20494,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100054,
+   "id": 20498,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100055,
+   "id": 20502,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100056,
+   "id": 20509,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100057,
+   "id": 20513,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100058,
+   "id": 20517,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100059,
+   "id": 20521,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100060,
+   "id": 20525,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100061,
+   "id": 20529,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100062,
+   "id": 20533,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100063,
+   "id": 20537,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100064,
+   "id": 20541,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100065,
+   "id": 20553,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100066,
+   "id": 20561,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100067,
+   "id": 20565,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100068,
+   "id": 20569,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100069,
+   "id": 20573,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100070,
+   "id": 20577,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100071,
+   "id": 20585,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100072,
+   "id": 20589,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100073,
+   "id": 20594,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100074,
+   "id": 20606,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100075,
+   "id": 20636,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100076,
+   "id": 20644,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100077,
+   "id": 20654,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100078,
+   "id": 20664,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100079,
+   "id": 20684,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100080,
+   "id": 20696,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100081,
+   "id": 20704,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100082,
+   "id": 20734,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100083,
+   "id": 20754,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100084,
+   "id": 20766,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100085,
+   "id": 20774,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100086,
+   "id": 20786,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100087,
+   "id": 20794,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100088,
+   "id": 20804,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100089,
+   "id": 20815,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100090,
+   "id": 20826,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100091,
+   "id": 20836,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100092,
+   "id": 20846,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100093,
+   "id": 20854,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100094,
+   "id": 20864,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100095,
+   "id": 20874,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100096,
+   "id": 20916,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100097,
+   "id": 20924,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100098,
+   "id": 20944,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100099,
+   "id": 20954,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100100,
+   "id": 20964,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100101,
+   "id": 20974,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100102,
+   "id": 20984,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100103,
+   "id": 20996,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100104,
+   "id": 21005,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100105,
+   "id": 21036,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100106,
+   "id": 26002,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100107,
+   "id": 26004,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100108,
+   "id": 26006,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100109,
+   "id": 26008,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100110,
+   "id": 26010,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100111,
+   "id": 26012,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100112,
+   "id": 26014,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100113,
+   "id": 26016,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100114,
+   "id": 26018,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100115,
+   "id": 26020,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100116,
+   "id": 26022,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100117,
+   "id": 26024,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100118,
+   "id": 26026,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100119,
+   "id": 26028,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100120,
+   "id": 26030,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100121,
+   "id": 26032,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100122,
+   "id": 26034,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100123,
+   "id": 26035,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100124,
+   "id": 26036,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100125,
+   "id": 26037,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100126,
+   "id": 26038,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100127,
+   "id": 26039,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100128,
+   "id": 26040,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100129,
+   "id": 28102,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100130,
+   "id": 28104,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100131,
+   "id": 28106,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100132,
+   "id": 28108,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100133,
+   "id": 28110,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100134,
+   "id": 28112,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 100135,
+   "id": 29004,
+   "level": 50,
+   "exp": 0
+  }
+ ],
+ "stigmata_list": [
+  {
+   "unique_id": 500000,
+   "id": 30037,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500001,
+   "id": 30041,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500002,
+   "id": 30045,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500003,
+   "id": 30049,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500004,
+   "id": 30053,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500005,
+   "id": 30090,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500006,
+   "id": 30094,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500007,
+   "id": 30098,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500008,
+   "id": 30102,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500009,
+   "id": 30106,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500010,
+   "id": 30143,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500011,
+   "id": 30147,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500012,
+   "id": 30151,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500013,
+   "id": 30155,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500014,
+   "id": 30159,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500015,
+   "id": 30181,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500016,
+   "id": 30185,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500017,
+   "id": 30189,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500018,
+   "id": 30193,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500019,
+   "id": 30197,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500020,
+   "id": 30201,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500021,
+   "id": 30205,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500022,
+   "id": 30209,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500023,
+   "id": 30213,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500024,
+   "id": 30217,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500025,
+   "id": 30230,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500026,
+   "id": 30234,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500027,
+   "id": 30238,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500028,
+   "id": 30242,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500029,
+   "id": 30246,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500030,
+   "id": 30250,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500031,
+   "id": 30254,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500032,
+   "id": 30258,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500033,
+   "id": 30262,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500034,
+   "id": 30266,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500035,
+   "id": 30270,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500036,
+   "id": 30274,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500037,
+   "id": 30302,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500038,
+   "id": 30306,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500039,
+   "id": 30310,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500040,
+   "id": 30314,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500041,
+   "id": 30318,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500042,
+   "id": 30322,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500043,
+   "id": 30326,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500044,
+   "id": 30330,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500045,
+   "id": 30334,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500046,
+   "id": 30362,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500047,
+   "id": 30366,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500048,
+   "id": 30370,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500049,
+   "id": 30389,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500050,
+   "id": 30390,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500051,
+   "id": 30391,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500052,
+   "id": 30395,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500053,
+   "id": 30399,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500054,
+   "id": 30403,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500055,
+   "id": 30407,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500056,
+   "id": 30411,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500057,
+   "id": 30415,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500058,
+   "id": 30419,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500059,
+   "id": 30423,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500060,
+   "id": 30427,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500061,
+   "id": 30452,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500062,
+   "id": 30456,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500063,
+   "id": 30460,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500064,
+   "id": 30464,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500065,
+   "id": 30468,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500066,
+   "id": 30472,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500067,
+   "id": 30476,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500068,
+   "id": 30480,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500069,
+   "id": 30484,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500070,
+   "id": 30488,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500071,
+   "id": 30492,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500072,
+   "id": 30496,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500073,
+   "id": 30500,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500074,
+   "id": 30504,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500075,
+   "id": 30508,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500076,
+   "id": 30539,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500077,
+   "id": 30543,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500078,
+   "id": 30547,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500079,
+   "id": 30551,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500080,
+   "id": 30555,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500081,
+   "id": 30559,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500082,
+   "id": 30563,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500083,
+   "id": 30567,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500084,
+   "id": 30571,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500085,
+   "id": 30575,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500086,
+   "id": 30579,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500087,
+   "id": 30583,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500088,
+   "id": 30608,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500089,
+   "id": 30612,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500090,
+   "id": 30616,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500091,
+   "id": 30620,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500092,
+   "id": 30624,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500093,
+   "id": 30628,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500094,
+   "id": 30632,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500095,
+   "id": 30636,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500096,
+   "id": 30640,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500097,
+   "id": 30644,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500098,
+   "id": 30648,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500099,
+   "id": 30652,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500100,
+   "id": 30656,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500101,
+   "id": 30660,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500102,
+   "id": 30664,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500103,
+   "id": 30686,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500104,
+   "id": 30690,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500105,
+   "id": 30694,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500106,
+   "id": 30698,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500107,
+   "id": 30702,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500108,
+   "id": 30706,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500109,
+   "id": 30710,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500110,
+   "id": 30714,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500111,
+   "id": 30718,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500112,
+   "id": 30722,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500113,
+   "id": 30726,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500114,
+   "id": 30738,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500115,
+   "id": 30742,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500116,
+   "id": 30746,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500117,
+   "id": 30750,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500118,
+   "id": 30754,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500119,
+   "id": 30758,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500120,
+   "id": 30762,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500121,
+   "id": 30766,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500122,
+   "id": 30770,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500123,
+   "id": 30774,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500124,
+   "id": 30778,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500125,
+   "id": 30782,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500126,
+   "id": 30786,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500127,
+   "id": 30790,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500128,
+   "id": 30804,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500129,
+   "id": 30814,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500130,
+   "id": 30824,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500131,
+   "id": 30834,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500132,
+   "id": 30844,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500133,
+   "id": 30854,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500134,
+   "id": 30864,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500135,
+   "id": 30874,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500136,
+   "id": 30884,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500137,
+   "id": 30894,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500138,
+   "id": 30904,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500139,
+   "id": 30914,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500140,
+   "id": 30934,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500141,
+   "id": 30954,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500142,
+   "id": 30964,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500143,
+   "id": 30974,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500144,
+   "id": 30984,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500145,
+   "id": 30994,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500146,
+   "id": 31004,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500147,
+   "id": 31014,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500148,
+   "id": 31024,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500149,
+   "id": 31034,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500150,
+   "id": 31044,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500151,
+   "id": 31054,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500152,
+   "id": 31064,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500153,
+   "id": 31074,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500154,
+   "id": 31084,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500155,
+   "id": 31094,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500156,
+   "id": 31104,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500157,
+   "id": 31114,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500158,
+   "id": 31134,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500159,
+   "id": 31144,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500160,
+   "id": 31154,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500161,
+   "id": 31164,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500162,
+   "id": 31174,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500163,
+   "id": 31184,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500164,
+   "id": 31254,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500165,
+   "id": 31264,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500166,
+   "id": 31274,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500167,
+   "id": 31284,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500168,
+   "id": 31294,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500169,
+   "id": 31304,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500170,
+   "id": 31314,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500171,
+   "id": 31384,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500172,
+   "id": 31394,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500173,
+   "id": 31404,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500174,
+   "id": 31414,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500175,
+   "id": 31424,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500176,
+   "id": 31434,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500177,
+   "id": 31454,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500178,
+   "id": 31474,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500179,
+   "id": 31484,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500180,
+   "id": 31494,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500181,
+   "id": 31504,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500182,
+   "id": 31514,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500183,
+   "id": 31524,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500184,
+   "id": 31534,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500185,
+   "id": 31544,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500186,
+   "id": 31554,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500187,
+   "id": 31584,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500188,
+   "id": 31594,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500189,
+   "id": 31604,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500190,
+   "id": 31614,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500191,
+   "id": 31624,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500192,
+   "id": 31634,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500193,
+   "id": 31644,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500194,
+   "id": 31654,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500195,
+   "id": 31664,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500196,
+   "id": 31674,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500197,
+   "id": 31704,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500198,
+   "id": 31714,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500199,
+   "id": 31724,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500200,
+   "id": 31734,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500201,
+   "id": 31824,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500202,
+   "id": 31854,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500203,
+   "id": 31864,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500204,
+   "id": 31874,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500205,
+   "id": 31884,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500206,
+   "id": 31894,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500207,
+   "id": 31904,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500208,
+   "id": 31914,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500209,
+   "id": 31934,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500210,
+   "id": 31954,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500211,
+   "id": 31964,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500212,
+   "id": 31974,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500213,
+   "id": 32054,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500214,
+   "id": 32074,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500215,
+   "id": 32084,
+   "level": 50,
+   "exp": 0
+  },
+  {
+   "unique_id": 500216,
+   "id": 32094,
+   "level": 50,
+   "exp": 0
+  }
+ ],
+ "material_list": [],
+ "notes": "全角色满级满技能、全皮肤已拥有；武器/圣痕只保留满级档(maxLv=50)各一件"
+}
